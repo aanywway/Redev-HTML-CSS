@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  color: #fff;
+}
+
+.main {
+  background-color: #070707;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.plans {
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(3, auto);
+  grid-template-areas:
+    'header header'
+    'basic-plan pro-plan'
+    'premium-plan premium-plan';
+  gap: 24px;
+}
+
+.plans__header {
+  grid-area: header;
+  margin-bottom: 36px;
+  text-align: center;
+  justify-self: center;
+  max-width: 640px;
+}
+
+.plans__title {
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 56px;
+}
+
+.plans__subtitle {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.card__basic,
+.card__pro,
+.card__premium {
+  border: 1px solid #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.card__basic {
+  grid-area: basic-plan;
+}
+
+.card__pro {
+  grid-area: pro-plan;
+}
+
+.card__basic,
+.card__pro {
+  background-color: #333333;
+}
+
+.card__premium {
+  grid-area: premium-plan;
+  color: #070707;
+  background-color: #f5aa21;
+}
+
+.card__title {
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 40px;
+}
+
+.card__text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+}
