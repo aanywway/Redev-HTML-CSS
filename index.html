@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Формы: Первое задание</title>
+  </head>
+  <body>
+    <form action="" method="post" class="form">
+      <div class="form__field">
+        <label class="form__label" for="fullName">Имя и Фамилия</label>
+        <input
+          class="form__input"
+          type="text"
+          id="fullName"
+          name="fullName"
+          placeholder="Александра Иванова"
+        />
+      </div>
+
+      <fieldset class="form__fieldset">
+        <legend class="form__legend">Показать цену</legend>
+        <div class="form__radios">
+          <label class="form__radio">
+            <input
+              class="form__radio-input"
+              type="radio"
+              name="price"
+              id="priceOnePerson"
+              value="person"
+              checked
+            />
+            на человека
+          </label>
+
+          <label class="form__radio">
+            <input
+              class="form__radio-input"
+              type="radio"
+              name="price"
+              id="priceForAll"
+              value="all"
+            />
+            на всех
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset class="form__fieldset">
+        <legend class="form__legend">Еда</legend>
+        <div class="form__radios form__radios--column">
+          <label class="form__radio">
+            <input
+              class="form__radio-input"
+              type="radio"
+              name="food"
+              id="food2"
+              value="two-meals"
+            />2-х разовое питание
+          </label>
+
+          <label class="form__radio">
+            <input
+              class="form__radio-input"
+              type="radio"
+              name="food"
+              id="food3"
+              value="three-meals"
+              checked
+            />3-х разовое питание
+          </label>
+
+          <label class="form__radio">
+            <input
+              class="form__radio-input"
+              type="radio"
+              name="food"
+              id="foodAll"
+              value="all-inclusive"
+            />Всё включено
+          </label>
+
+          <label class="form__radio">
+            <input
+              class="form__radio-input"
+              type="radio"
+              name="food"
+              id="foodNone"
+              value="no-food"
+            />Без еды
+          </label>
+
+          <label class="form__radio">
+            <input
+              class="form__radio-input"
+              type="radio"
+              name="food"
+              id="foodBreakfast"
+              value="breakfast"
+            />Завтраки
+          </label>
+        </div>
+      </fieldset>
+    </form>
+  </body>
+</html>
