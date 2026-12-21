@@ -1,0 +1,63 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter Tight', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.cards__container {
+  display: flex;
+  gap: 30px;
+}
+
+.cards__media {
+  position: relative;
+}
+
+.cards__socials {
+  position: absolute;
+  right: 28px;
+  bottom: 24px;
+  display: flex;
+  gap: 10px;
+  list-style: none;
+}
+
+.cards__social {
+  display: block;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-position: center;
+}
+
+.cards__social-fb {
+  background-image: url(./images/fb-icon.png);
+}
+
+.cards__social-tw {
+  background-image: url(./images/tw-icon.png);
+}
+
+.cards__social-ld {
+  background-image: url(./images/ld-icon.png);
+}
+
+.cards__social-ig {
+  background-image: url(./images/ig-icon.png);
+}
+.cards__caption {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 110px;
+  letter-spacing: -2%;
+  text-transform: uppercase;
+  border-bottom: 1px solid #00ac6d;
+}
