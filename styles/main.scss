@@ -1,0 +1,171 @@
+@import 'variables';
+@import 'mixins';
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: $font;
+  color: $text-color;
+  background: $bg-color;
+}
+
+.container {
+  width: 100%;
+  max-width: $container-width;
+  margin: 0 auto;
+  padding: 0 $container-padding;
+}
+
+.about {
+  padding: 80px 0;
+
+  &__header {
+    margin-bottom: 48px;
+  }
+
+  &__subtitle {
+    display: inline-block;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: $badge-text-color;
+    background: $badge-bg-color;
+    border-radius: 999px;
+  }
+
+  &__title {
+    margin-top: 16px;
+    font-size: $font-size-title;
+    font-weight: 600;
+    line-height: 1.2;
+    color: $text-color;
+  }
+
+  &__content {
+    display: flex;
+    align-items: flex-start;
+    gap: 48px;
+  }
+
+  &__text {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-size: $font-size-base;
+    line-height: 1.6;
+    color: $text-muted-color;
+  }
+
+  &__list {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    list-style: none;
+  }
+
+  &__item {
+    padding: 24px;
+    background: $surface-color;
+    border: 1px solid $border-color;
+    border-radius: 16px;
+    transition: all $transition-base;
+  }
+
+  &__item:hover {
+    border-color: $accent-color;
+    box-shadow: 0 10px 30px $shadow-color;
+    transform: translateY(-2px);
+  }
+
+  &__item-title {
+    font-size: $font-size-lg;
+    font-weight: 600;
+    color: $text-color;
+  }
+
+  &__item-text {
+    margin-top: 8px;
+    font-size: $font-size-sm;
+    line-height: 1.5;
+    color: $text-muted-color;
+  }
+
+  &__button {
+    align-self: flex-start;
+    margin-top: 8px;
+    padding: 12px 28px;
+    font: inherit;
+    font-size: $font-size-base;
+    font-weight: 500;
+    color: #fff;
+    background: $accent-color;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all $transition-base;
+  }
+
+  &__button:hover {
+    background: $accent-hover-color;
+    box-shadow: 0 8px 20px $shadow-color;
+  }
+
+  &__button:active {
+    transform: scale(0.97);
+  }
+
+  &__button:focus-visible {
+    outline: 2px solid $accent-color;
+    outline-offset: 3px;
+  }
+
+  @include tablet {
+    padding: 64px 0;
+
+    &__title {
+      font-size: 32px;
+    }
+
+    &__content {
+      gap: 32px;
+    }
+  }
+
+  @include mobile {
+    padding: 48px 0;
+
+    &__title {
+      font-size: 26px;
+    }
+
+    &__content {
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    &__button {
+      width: 100%;
+      text-align: center;
+    }
+  }
+
+  @include mobile-sm {
+    &__title {
+      font-size: 22px;
+    }
+
+    &__item {
+      padding: 18px;
+    }
+  }
+}
