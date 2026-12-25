@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Swiper: Первое задание</title>
+  </head>
+  <body>
+    <div class="plants">
+      <div class="container">
+        <div class="swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide plant">
+              <div class="plant__wrapper-image">
+                <img class="plant__wrapper" src="./images/plant.png" alt="Plant" />
+              </div>
+              <div class="plant__wrapper-text">
+                <h3 class="plant__title">We Have Small And Best O2 Plants Collection’s</h3>
+                <p class="plant__text">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua
+                </p>
+                <p class="plant__text">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+                </p>
+                <button class="plant__button" type="button">Explore</button>
+              </div>
+            </div>
+            <div class="swiper-slide plant">
+              <div class="plant__wrapper-image">
+                <img class="plant__wrapper" src="./images/plant.png" alt="Plant" />
+              </div>
+              <div class="plant__wrapper-text">
+                <h3 class="plant__title">We Have Small And Best O2 Plants Collection’s</h3>
+                <p class="plant__text">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua
+                </p>
+                <p class="plant__text">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+                </p>
+                <button class="plant__button" type="button">Explore</button>
+              </div>
+            </div>
+            <div class="swiper-slide plant">
+              <div class="plant__wrapper-image">
+                <img class="plant__wrapper" src="./images/plant.png" alt="Plant" />
+              </div>
+              <div class="plant__wrapper-text">
+                <h3 class="plant__title">We Have Small And Best O2 Plants Collection’s</h3>
+                <p class="plant__text">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua
+                </p>
+                <p class="plant__text">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+                </p>
+                <button class="plant__button" type="button">Explore</button>
+              </div>
+            </div>
+            <div class="swiper-slide plant">
+              <div class="plant__wrapper-image">
+                <img class="plant__wrapper" src="./images/plant.png" alt="Plant" />
+              </div>
+              <div class="plant__wrapper-text">
+                <h3 class="plant__title">We Have Small And Best O2 Plants Collection’s</h3>
+                <p class="plant__text">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua
+                </p>
+                <p class="plant__text">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+                </p>
+                <button class="plant__button" type="button">Explore</button>
+              </div>
+            </div>
+            <div class="swiper-slide plant">
+              <div class="plant__wrapper-image">
+                <img class="plant__wrapper" src="./images/plant.png" alt="Plant" />
+              </div>
+              <div class="plant__wrapper-text">
+                <h3 class="plant__title">We Have Small And Best O2 Plants Collection’s</h3>
+                <p class="plant__text">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua
+                </p>
+                <p class="plant__text">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+                </p>
+                <button class="plant__button" type="button">Explore</button>
+              </div>
+            </div>
+            <div class="swiper-slide plant">
+              <div class="plant__wrapper-image">
+                <img class="plant__wrapper" src="./images/plant.png" alt="Plant" />
+              </div>
+              <div class="plant__wrapper-text">
+                <h3 class="plant__title">We Have Small And Best O2 Plants Collection’s</h3>
+                <p class="plant__text">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua
+                </p>
+                <p class="plant__text">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+                </p>
+                <button class="plant__button" type="button">Explore</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-pagination"></div>
+
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <script>
+      const swiper = new Swiper('.swiper', {
+        // Optional parameters
+        loop: true,
+
+        breakpoints: {
+          320: { slidesPerView: 1, spaceBetween: 10 },
+          768: { slidesPerView: 2, spaceBetween: 20 },
+          1024: { slidesPerView: 3, spaceBetween: 30 },
+        },
+
+        // If we need pagination
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true,
+        },
+
+        // Navigation arrows
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+      });
+    </script>
+  </body>
+</html>
