@@ -134,7 +134,7 @@ body {
   transform: translateY(-50%);
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1023px) {
   .swiper-slide.plant {
     min-height: 520px;
     padding: 24px;
@@ -165,7 +165,7 @@ body {
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 767px) {
   body {
     align-items: flex-start;
     padding: 24px 0;
@@ -210,7 +210,7 @@ body {
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 479px) {
   .container {
     padding: 0 12px;
   }
