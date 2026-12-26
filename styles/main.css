@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: #1c1c1c;
+  background: #f7f8f6;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.about {
+  padding: 80px 0;
+}
+.about__header {
+  margin-bottom: 48px;
+}
+.about__subtitle {
+  display: inline-block;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #2f6f4e;
+  background: #e8f3ec;
+  border-radius: 999px;
+}
+.about__title {
+  margin-top: 16px;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #1c1c1c;
+}
+.about__content {
+  display: flex;
+  align-items: flex-start;
+  gap: 48px;
+}
+.about__text {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #5f6670;
+}
+.about__list {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  list-style: none;
+}
+.about__item {
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e3e7e1;
+  border-radius: 16px;
+  transition: all 0.2s ease;
+}
+.about__item:hover {
+  border-color: #2f6f4e;
+  box-shadow: 0 10px 30px rgba(47, 111, 78, 0.2);
+  transform: translateY(-2px);
+}
+.about__item-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1c1c1c;
+}
+.about__item-text {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #5f6670;
+}
+.about__button {
+  align-self: flex-start;
+  margin-top: 8px;
+  padding: 12px 28px;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+  background: #2f6f4e;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.about__button:hover {
+  background: #23573d;
+  box-shadow: 0 8px 20px rgba(47, 111, 78, 0.2);
+}
+.about__button:active {
+  transform: scale(0.97);
+}
+.about__button:focus-visible {
+  outline: 2px solid #2f6f4e;
+  outline-offset: 3px;
+}
+@media (max-width: 1024px) {
+  .about {
+    padding: 64px 0;
+  }
+  .about__title {
+    font-size: 32px;
+  }
+  .about__content {
+    gap: 32px;
+  }
+}
+@media (max-width: 768px) {
+  .about {
+    padding: 48px 0;
+  }
+  .about__title {
+    font-size: 26px;
+  }
+  .about__content {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .about__button {
+    width: 100%;
+    text-align: center;
+  }
+}
+@media (max-width: 480px) {
+  .about__title {
+    font-size: 22px;
+  }
+  .about__item {
+    padding: 18px;
+  }
+}/*# sourceMappingURL=main.css.map */

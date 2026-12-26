@@ -1,0 +1,58 @@
+@import 'abstracts/variables';
+@import 'abstracts/mixins';
+@import 'base/reset';
+
+body {
+  background: $bg-color;
+  font-family: $font-family-base;
+  padding: $body-padding;
+  @include flex();
+  @include respond-to(large) {
+    padding: 0 15px;
+  }
+}
+
+.promo-card {
+  width: 100%;
+  max-width: $card-max-width;
+  padding: $card-padding;
+  border-radius: $card-radius;
+  background: $surface-color;
+  @include flex(row, center, center, $card-gap);
+  @include respond-to(xlarge) {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 50px 30px;
+    gap: 30px;
+  }
+
+  &__content {
+    @include flex(column, flex-start, flex-start, $content-gap);
+  }
+
+  &__title {
+    @include typography($title-font-size, $title-font-weight, $title-line-height);
+    color: $text-color;
+    text-transform: uppercase;
+    @include respond-to(medium) {
+      font-size: 22px;
+    }
+  }
+
+  &__text {
+    @include typography($text-font-size, $text-font-weight);
+    color: $text-secondary-color;
+    @include respond-to(medium) {
+      font-size: 14px;
+    }
+  }
+
+  &__button {
+    @include typography($btn-font-size, 400);
+    color: $btn-text-color;
+    background: $btn-bg-color;
+    border-radius: $btn-radius;
+    padding: $btn-padding;
+    flex-shrink: 0;
+  }
+}

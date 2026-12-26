@@ -1,0 +1,35 @@
+$bg-color: #0f0f0f;
+$surface-color: #c2b4a3;
+$text-color: #0f0f0f;
+$text-secondary-color: #1f1f1f;
+$btn-bg-color: #1f1f1f;
+$btn-text-color: #ffffff;
+
+$font-family-base: 'Roboto', sans-serif;
+
+$body-padding: 0 80px;
+
+$card-radius: 16px;
+$card-max-width: 1280px;
+$card-gap: 150px;
+$card-padding: 80px 120px 80px 120px;
+
+$content-gap: 12px;
+
+$title-font-size: 48px;
+$title-font-weight: 500;
+$title-line-height: 1.2;
+
+$text-font-size: 16px;
+$text-font-weight: 400;
+
+$btn-radius: 8px;
+$btn-padding: 14px 20px;
+$btn-font-size: 14px;
+
+$breakpoints: (
+  small: 575px,
+  medium: 767px,
+  large: 991px,
+  xlarge: 1199px,
+);
